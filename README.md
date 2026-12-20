@@ -27,4 +27,4 @@ npm run build
 
 ## Technologies and credits
 
-TypeScript and Vite. Exercise starter code is supplied by GoIT; the typing work was completed with AI assistance.
+TypeScript and Vite. Exercise starter code is supplied by GoIT; the exercises focus on adding types without changing the original behaviour.
